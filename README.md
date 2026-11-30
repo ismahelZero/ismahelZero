@@ -80,7 +80,7 @@ My expertise spans migrating legacy systems, architecting complex multi-tier das
 
 ## 📊 Development Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C588%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C590%20hrs%206%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.21%20million%20lines%20of%20code-blue?style=flat)
 
@@ -111,18 +111,17 @@ Sunday                   2629 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-TypeScript               2 hrs 44 mins       ███████████░░░░░░░░░░░░░░   43.31 % 
-Markdown                 1 hr 35 mins        ██████░░░░░░░░░░░░░░░░░░░   25.24 % 
-JSON                     42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-GitIgnore file           29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
-Other                    16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+TypeScript               2 hrs 23 mins       ███████████░░░░░░░░░░░░░░   42.06 % 
+Markdown                 1 hr 24 mins        ██████░░░░░░░░░░░░░░░░░░░   24.83 % 
+JSON                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+GitIgnore file           28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
+Bash                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 
 🔥 Editors: 
-WebStorm                 6 hrs 2 mins        ████████████████████████░   95.59 % 
-Claude Code              16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+WebStorm                 5 hrs 41 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 19 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 41 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +137,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 00:02:56 UTC
+ Last Updated on 30/11/2026 00:47:54 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
