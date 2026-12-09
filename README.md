@@ -84,47 +84,6 @@ My expertise spans migrating legacy systems, architecting complex multi-tier das
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.26%20million%20lines%20of%20code-blue?style=flat)
 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                4855 commits        █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
-🌆 Daytime                14627 commits       ████████████████░░░░░░░░░   64.80 % 
-🌃 Evening                2499 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-🌙 Night                  593 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   3948 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Tuesday                  2916 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-Wednesday                2958 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
-Thursday                 3034 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-Friday                   127 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
-Saturday                 6950 commits        ████████░░░░░░░░░░░░░░░░░   30.79 % 
-Sunday                   2641 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Baghdad
-
-💬 Programming Languages: 
-TypeScript               3 hrs 36 mins       ███████████░░░░░░░░░░░░░░   44.78 % 
-Markdown                 1 hr 28 mins        █████░░░░░░░░░░░░░░░░░░░░   18.35 % 
-Text                     53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-Bash                     48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
-JSON                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
-
-🔥 Editors: 
-WebStorm                 6 hrs 6 mins        ███████████████████░░░░░░   75.75 % 
-Claude Code              1 hr 57 mins        ██████░░░░░░░░░░░░░░░░░░░   24.25 % 
-
-💻 Operating System: 
-Linux                    8 hrs 4 mins        █████████████████████████   100.00 % 
-```
-
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -138,7 +97,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:22:40 UTC
+ Last Updated on 09/12/2026 04:01:15 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
