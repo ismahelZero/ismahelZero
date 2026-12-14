@@ -82,26 +82,26 @@ My expertise spans migrating legacy systems, architecting complex multi-tier das
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C603%20hrs%2059%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.27%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.33%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4872 commits        █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
-🌆 Daytime                14649 commits       ████████████████░░░░░░░░░   64.78 % 
-🌃 Evening                2499 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+🌞 Morning                4882 commits        █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
+🌆 Daytime                14679 commits       ████████████████░░░░░░░░░   64.80 % 
+🌃 Evening                2499 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
 🌙 Night                  593 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   3954 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Tuesday                  2917 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-Wednesday                2968 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
-Thursday                 3050 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Monday                   3949 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
+Tuesday                  2915 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Wednesday                2969 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+Thursday                 3052 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
 Friday                   127 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
-Saturday                 6952 commits        ████████░░░░░░░░░░░░░░░░░   30.74 % 
-Sunday                   2645 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
+Saturday                 6950 commits        ████████░░░░░░░░░░░░░░░░░   30.68 % 
+Sunday                   2691 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
 ```
 
 
@@ -111,18 +111,18 @@ Sunday                   2645 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-TypeScript               3 hrs 8 mins        █████████░░░░░░░░░░░░░░░░   36.48 % 
-Markdown                 1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-Bash                     1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
-JSON                     55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
-Text                     44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+TypeScript               2 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   36.38 % 
+Bash                     1 hr 30 mins        ██████░░░░░░░░░░░░░░░░░░░   23.58 % 
+JSON                     51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
+YAML                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+Other                    31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 57 mins       ██████████████░░░░░░░░░░░   57.45 % 
-WebStorm                 3 hrs 40 mins       ███████████░░░░░░░░░░░░░░   42.55 % 
+Claude Code              4 hrs 43 mins       ██████████████████░░░░░░░   73.60 % 
+WebStorm                 1 hr 41 mins        ███████░░░░░░░░░░░░░░░░░░   26.40 % 
 
 💻 Operating System: 
-Linux                    8 hrs 37 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +138,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 07:49:34 UTC
+ Last Updated on 14/12/2026 08:17:21 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
