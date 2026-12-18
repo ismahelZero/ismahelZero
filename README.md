@@ -80,7 +80,7 @@ My expertise spans migrating legacy systems, architecting complex multi-tier das
 
 ## 📊 Development Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C614%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C618%20hrs%2051%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-21.48%20million%20lines%20of%20code-blue?style=flat)
 
@@ -111,18 +111,18 @@ Sunday                   2709 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-TypeScript               8 hrs 15 mins       ██████████████████░░░░░░░   72.99 % 
-Bash                     50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-JSON                     48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.07 % 
-JavaScript               29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
-Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+TypeScript               8 hrs 48 mins       ███████████████░░░░░░░░░░   58.69 % 
+Markdown                 3 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   20.17 % 
+Bash                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+JavaScript               49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
+Other                    34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 16 mins       ████████████████████░░░░░   81.86 % 
-WebStorm                 2 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
+Claude Code              13 hrs 8 mins       ██████████████████████░░░   87.58 % 
+WebStorm                 1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
 
 💻 Operating System: 
-Linux                    11 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    14 hrs 59 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +138,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 22:33:16 UTC
+ Last Updated on 18/12/2026 22:26:53 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
