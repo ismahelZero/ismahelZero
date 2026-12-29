@@ -111,18 +111,18 @@ Sunday                   2968 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-TypeScript               4 hrs 26 mins       ████████████░░░░░░░░░░░░░   49.19 % 
-JSON                     1 hr 47 mins        █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
-Markdown                 1 hr 34 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
-JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-YAML                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
+TypeScript               3 hrs 16 mins       ████████████░░░░░░░░░░░░░   46.69 % 
+JSON                     1 hr 45 mins        ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Markdown                 1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
+YAML                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+JavaScript               16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 40 mins       █████████████████████░░░░   85.15 % 
-WebStorm                 1 hr 20 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+Claude Code              5 hrs 46 mins       █████████████████████░░░░   82.16 % 
+WebStorm                 1 hr 15 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.84 % 
 
 💻 Operating System: 
-Linux                    9 hrs               █████████████████████████   100.00 % 
+Linux                    7 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +138,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 22:44:25 UTC
+ Last Updated on 29/12/2026 02:11:37 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
