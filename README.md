@@ -82,26 +82,26 @@ My expertise spans migrating legacy systems, architecting complex multi-tier das
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C628%20hrs%2034%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.69%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.90%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5409 commits        ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
-🌆 Daytime                15683 commits       ████████████████░░░░░░░░░   64.46 % 
-🌃 Evening                2616 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
-🌙 Night                  620 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+🌞 Morning                5478 commits        ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
+🌆 Daytime                15863 commits       ████████████████░░░░░░░░░   64.42 % 
+🌃 Evening                2655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
+🌙 Night                  629 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   4277 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
-Tuesday                  3179 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-Wednesday                3269 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-Thursday                 3339 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Friday                   139 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
-Saturday                 7157 commits        ███████░░░░░░░░░░░░░░░░░░   29.42 % 
-Sunday                   2968 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+Monday                   4332 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
+Tuesday                  3228 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+Wednesday                3313 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
+Thursday                 3379 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
+Friday                   143 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+Saturday                 7218 commits        ███████░░░░░░░░░░░░░░░░░░   29.31 % 
+Sunday                   3012 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
 ```
 
 
@@ -111,18 +111,18 @@ Sunday                   2968 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-TypeScript               2 hrs 38 mins       ██████████████████░░░░░░░   71.83 % 
-Markdown                 44 mins             █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
-YAML                     8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
-JSON                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+Markdown                 33 mins             █████████████░░░░░░░░░░░░   53.27 % 
+TypeScript               24 mins             ██████████░░░░░░░░░░░░░░░   38.12 % 
+JSON                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 43 mins       ███████████████████░░░░░░   74.23 % 
-WebStorm                 56 mins             ██████░░░░░░░░░░░░░░░░░░░   25.77 % 
+Claude Code              54 mins             █████████████████████░░░░   85.31 % 
+WebStorm                 9 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
 
 💻 Operating System: 
-Linux                    3 hrs 40 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 3 mins         █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +138,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 00:01:42 UTC
+ Last Updated on 31/12/2026 00:03:47 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
