@@ -82,26 +82,26 @@ My expertise spans migrating legacy systems, architecting complex multi-tier das
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C628%20hrs%2034%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.90%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-23.18%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5478 commits        ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
-🌆 Daytime                15863 commits       ████████████████░░░░░░░░░   64.42 % 
-🌃 Evening                2655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
-🌙 Night                  629 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+🌞 Morning                5581 commits        ██████░░░░░░░░░░░░░░░░░░░   22.33 % 
+🌆 Daytime                16081 commits       ████████████████░░░░░░░░░   64.34 % 
+🌃 Evening                2694 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
+🌙 Night                  638 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   4332 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-Tuesday                  3228 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
-Wednesday                3313 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-Thursday                 3379 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Friday                   143 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-Saturday                 7218 commits        ███████░░░░░░░░░░░░░░░░░░   29.31 % 
-Sunday                   3012 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Monday                   4400 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
+Tuesday                  3286 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
+Wednesday                3371 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Thursday                 3442 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
+Friday                   147 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+Saturday                 7281 commits        ███████░░░░░░░░░░░░░░░░░░   29.13 % 
+Sunday                   3067 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
 ```
 
 
@@ -111,18 +111,17 @@ Sunday                   3012 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Baghdad
 
 💬 Programming Languages: 
-Markdown                 33 mins             █████████████░░░░░░░░░░░░   53.27 % 
-TypeScript               24 mins             ██████████░░░░░░░░░░░░░░░   38.12 % 
-JSON                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
-Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+TypeScript               3 hrs 53 mins       ██████████████████░░░░░░░   72.62 % 
+Markdown                 1 hr 4 mins         █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
+JSON                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
 
 🔥 Editors: 
-Claude Code              54 mins             █████████████████████░░░░   85.31 % 
-WebStorm                 9 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+Claude Code              5 hrs 4 mins        ████████████████████████░   94.81 % 
+WebStorm                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
 
 💻 Operating System: 
-Linux                    1 hr 3 mins         █████████████████████████   100.00 % 
+Linux                    5 hrs 21 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +137,7 @@ Dart                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 00:03:47 UTC
+ Last Updated on 31/12/2026 23:59:13 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 How to reach me
